@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|c:\\users\\jadey\\onedrive\\desktop\\2nd year semester 2\\clvd1b\\icetask2\\icetask2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|solutionrelative:icetask2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|c:\\users\\jadey\\onedrive\\desktop\\2nd year semester 2\\clvd1b\\icetask2\\icetask2\\views\\customer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|solutionrelative:icetask2\\views\\customer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|c:\\users\\jadey\\onedrive\\desktop\\2nd year semester 2\\clvd1b\\icetask2\\icetask2\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|solutionrelative:icetask2\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|c:\\users\\jadey\\onedrive\\desktop\\2nd year semester 2\\clvd1b\\icetask2\\icetask2\\services\\tableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|solutionrelative:icetask2\\services\\tableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|c:\\users\\jadey\\onedrive\\desktop\\2nd year semester 2\\clvd1b\\icetask2\\icetask2\\services\\itableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|solutionrelative:icetask2\\services\\itableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|c:\\users\\jadey\\onedrive\\desktop\\2nd year semester 2\\clvd1b\\icetask2\\icetask2\\models\\customerentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|solutionrelative:icetask2\\models\\customerentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|c:\\users\\jadey\\onedrive\\desktop\\2nd year semester 2\\clvd1b\\icetask2\\icetask2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|solutionrelative:icetask2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|c:\\users\\jadey\\onedrive\\desktop\\2nd year semester 2\\clvd1b\\icetask2\\icetask2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|solutionrelative:icetask2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|c:\\users\\jadey\\onedrive\\desktop\\2nd year semester 2\\clvd1b\\icetask2\\icetask2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|solutionrelative:icetask2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|c:\\users\\jadey\\onedrive\\desktop\\2nd year semester 2\\clvd1b\\icetask2\\icetask2\\icetask2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F4ACEAD3-7E8C-4E8E-91BB-C0788FDFBF62}|icetask2\\icetask2.csproj|solutionrelative:icetask2\\icetask2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "icetask2\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Properties\\launchSettings.json",
+              "RelativeToolTip": "icetask2\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T10:43:58.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cshtml",
+              "DocumentMoniker": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Views\\Customer.cshtml",
+              "RelativeDocumentMoniker": "icetask2\\Views\\Customer.cshtml",
+              "ToolTip": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Views\\Customer.cshtml",
+              "RelativeToolTip": "icetask2\\Views\\Customer.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAmwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T10:43:24.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "icetask2\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "icetask2\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAmwGkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T10:42:46.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TableService.cs",
+              "DocumentMoniker": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Services\\TableService.cs",
+              "RelativeDocumentMoniker": "icetask2\\Services\\TableService.cs",
+              "ToolTip": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Services\\TableService.cs",
+              "RelativeToolTip": "icetask2\\Services\\TableService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAmwEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T10:41:43.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITableService.cs",
+              "DocumentMoniker": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Services\\ITableService.cs",
+              "RelativeDocumentMoniker": "icetask2\\Services\\ITableService.cs",
+              "ToolTip": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Services\\ITableService.cs",
+              "RelativeToolTip": "icetask2\\Services\\ITableService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T10:41:06.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerEntity.cs",
+              "DocumentMoniker": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Models\\CustomerEntity.cs",
+              "RelativeDocumentMoniker": "icetask2\\Models\\CustomerEntity.cs",
+              "ToolTip": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Models\\CustomerEntity.cs",
+              "RelativeToolTip": "icetask2\\Models\\CustomerEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T10:39:18.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "icetask2\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Models\\Customer.cs",
+              "RelativeToolTip": "icetask2\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T10:39:03.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\appsettings.json",
+              "RelativeDocumentMoniker": "icetask2\\appsettings.json",
+              "ToolTip": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\appsettings.json",
+              "RelativeToolTip": "icetask2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T10:37:47.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Program.cs",
+              "RelativeDocumentMoniker": "icetask2\\Program.cs",
+              "ToolTip": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\Program.cs",
+              "RelativeToolTip": "icetask2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T10:35:29.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "icetask2",
+              "DocumentMoniker": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\icetask2.csproj",
+              "RelativeDocumentMoniker": "icetask2\\icetask2.csproj",
+              "ToolTip": "C:\\Users\\jadey\\OneDrive\\Desktop\\2ND YEAR SEMESTER 2\\CLVD1B\\icetask2\\icetask2\\icetask2.csproj",
+              "RelativeToolTip": "icetask2\\icetask2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T10:35:03.435Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
